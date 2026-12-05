@@ -1,0 +1,7 @@
+{
+  "name": "crest-star",
+  "version": "0.8.24",
+  "description": "crest-star",
+  "main": "./src/two.js",
+  "license": "MIT"
+}
